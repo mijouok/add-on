@@ -1,0 +1,10 @@
+## Interface: 120107
+## Title: AzerothNav
+## Notes: 当前区域坐标导航，输入 /anav 查看用法
+## Version: 0.4.0
+## SavedVariables: AzerothNavTrail
+Nav.lua
+Route.lua
+Flight.lua
+OreSites.lua
+Materials.lua
